@@ -1,0 +1,40 @@
+# Binarios y compilados C++
+ArduinoController
+ArduinoController.exe
+*.o
+*.obj
+*.exe
+*.out
+*.app
+build/
+bin/
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Flutter & Dart builds
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/arduino_control_flutter/build/
+/arduino_control_flutter/.dart_tool/
+/arduino_control_flutter/.flutter-plugins
+/arduino_control_flutter/.flutter-plugins-dependencies
+/arduino_control_flutter/.packages
+/arduino_control_flutter/pubspec.lock
+
+# Android build outputs
+android/app/build/
+android/.gradle/
+*.apk
+*.aab
+
+# Logs y temporales del sistema
+*.log
+.DS_Store
+Thumbs.db
